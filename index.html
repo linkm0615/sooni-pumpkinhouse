@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>쑤니의 펌킨하우스</title>
+<meta name="claude:search" content="실존 고양이 쑤니를 주인공으로 한 AI 3D 애니메이션 릴스 채널의 홈페이지. 호박색과 크림색 화면에 에피소드 영상, 실제 사진과 애니 캐릭터 비교, 가족 캐릭터 소개, 제작 핸드북 안내가 있다. 펫 인플루언서 브랜드 사이트, 링크인바이오 랜딩페이지.">
+<meta name="description" content="호박 집에 사는 진짜 고양이 쑤니의 하루를 대사 없는 3D 애니메이션으로 만듭니다.">
+<meta property="og:title" content="쑤니의 펌킨하우스">
+<meta property="og:description" content="진짜 고양이 쑤니의 하루를 3D 애니로">
+<link rel="stylesheet" href="style.css">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:clamp(24px,4vw,64px)}
+.hero .art{position:relative}
+.hero .art img{border-radius:40% 40% 32px 32px;aspect-ratio:1;object-fit:cover;box-shadow:0 30px 60px -20px rgba(80,30,0,.45)}
+.hero .bubble{position:absolute;left:-14px;bottom:28px;background:#fff;color:#38200f;border-radius:18px;padding:12px 16px;font-weight:700;font-size:15px;box-shadow:0 10px 30px -10px rgba(0,0,0,.35)}
+.hero .btn.ghost{color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.hero .btn.white{background:#fff;color:#b44f05}
+@media(max-width:780px){.hero{grid-template-columns:1fr}.hero .art{order:-1}.hero .art img{aspect-ratio:4/3;border-radius:32px}.hero .bubble{left:12px;bottom:12px}}
+.vs{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr);align-items:end}
+.vs figure{margin:0}
+.vs figure img{border-radius:24px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.vs figcaption{font-weight:750;margin-top:10px}
+.marks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.marks li{display:flex;gap:12px;align-items:flex-start}
+.marks i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--pk);color:#fff;font-style:normal;font-weight:800;display:grid;place-items:center;font-size:14px;margin-top:1px}
+@media(max-width:780px){.vs{grid-template-columns:1fr 1fr}.vs .txt{grid-column:1/-1}}
+.eps{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.eps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.eps>*{flex:0 0 min(62vw,260px);scroll-snap-align:start}}
+.ep{margin:0}
+.ep .v{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/16;background:#2a1c12}
+.ep video,.ep .poster{width:100%;height:100%!important;object-fit:cover}
+.ep .poster{display:none}
+.ep h3{margin:14px 0 4px}
+.ep p{color:#fff2e4;font-size:15px;margin:0}
+.fam{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:780px){.fam{grid-template-columns:1fr}}
+.fam .card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center}
+.fam img{width:96px;height:120px;object-fit:cover;object-position:top;border-radius:16px;background:var(--pk2)}
+.fam b{font-size:18px}
+.cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.cta img{border-radius:24px}
+.cta .price{font-size:clamp(28px,3.4vw,38px);font-weight:850;color:#fff}
+@media(max-width:780px){.cta{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html"><img src="img/face.webp" alt="">쑤니의 펌킨하우스</a>
+  <nav><a class="hide-s" href="#episodes">에피소드</a><a class="hide-s" href="#family">가족</a><a href="handbook.html">제작 핸드북</a></nav>
+</div></header>
+
+<section class="band pk"><div class="wrap hero">
+  <div>
+    <span class="tag">실존 고양이 · AI 3D 애니메이션</span>
+    <h1>호박 집에 사는 진짜 고양이, 쑤니의 하루</h1>
+    <p class="lead">오렌지 태비에 네 발 모두 흰 양말. 실제 쑤니가 매일 하는 행동을 대사 없는 15~35초 애니메이션으로 만듭니다.</p>
+    <div class="row">
+      <a class="btn white" data-insta href="#">인스타에서 보기</a>
+      <a class="btn ghost" href="handbook.html">쑤니처럼 만드는 법</a>
+    </div>
+  </div>
+  <div class="art"><img src="img/hero.webp" alt="소파 너머로 츄르를 바라보는 애니메이션 쑤니" width="900" height="900"><div class="bubble">방금 츄르 뜯는 소리 났지?</div></div>
+</div></section>
+
+<section class="band"><div class="wrap grid vs">
+  <figure><img src="img/real.webp" alt="실제 고양이 쑤니 사진" loading="lazy"><figcaption>실제 쑤니</figcaption></figure>
+  <figure><img src="img/anim.webp" alt="3D 애니메이션 캐릭터 쑤니" loading="lazy"><figcaption>애니 쑤니</figcaption></figure>
+  <div class="txt">
+    <span class="tag">사진 한 장에서 시작한 캐릭터</span>
+    <h2>어느 컷에서 봐도 같은 쑤니</h2>
+    <p class="soft">AI 영상은 컷마다 고양이 생김새가 바뀌기 쉽습니다. 펌킨하우스는 실제 쑤니의 특징 세 가지를 먼저 고정하고 모든 장면을 만듭니다.</p>
+    <ul class="marks">
+      <li><i>1</i><span>가슴의 흰 턱받이와 콧등의 흰 줄</span></li>
+      <li><i>2</i><span>네 발 모두 흰 양말</span></li>
+      <li><i>3</i><span>등과 옆구리의 고등어 줄무늬, 통통한 체형</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band pk" id="episodes"><div class="wrap">
+  <span class="tag">에피소드</span>
+  <h2>소리 없이 봐도 웃긴 30초</h2>
+  <p class="lead">자막도 대사도 없습니다. 표정과 동작만으로 이야기가 전해지도록 만듭니다.</p>
+  <div class="grid eps" id="eplist"></div>
+</div></section>
+
+<section class="band" id="family"><div class="wrap">
+  <span class="tag">펌킨하우스 가족</span>
+  <h2>능청 고양이와 두 집사</h2>
+  <div class="grid fam" style="margin-top:24px">
+    <div class="card"><img src="img/anim.webp" alt="쑤니" loading="lazy"><div><b>쑤니</b><p class="soft" style="margin:4px 0 0">능청스러운 장난꾸러기. 간식 소리는 방 세 개 너머에서도 듣고, 당한 건 꼭 갚습니다.</p></div></div>
+    <div class="card"><img src="img/mom.webp" alt="엄마 집사" loading="lazy"><div><b>엄마</b><p class="soft" style="margin:4px 0 0">작전가. 쑤니가 눈치채면 작전을 바꿔 끝까지 다시 도전합니다.</p></div></div>
+    <div class="card"><img src="img/dad.webp" alt="아빠 집사" loading="lazy"><div><b>아빠</b><p class="soft" style="margin:4px 0 0">허당. 츄르 한 봉지에 무장해제되는 쑤니 전용 간식 담당입니다.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band dark"><div class="wrap cta">
+  <img src="img/turn.webp" alt="쑤니 캐릭터 정면·측면·뒷면 삼면도" loading="lazy">
+  <div>
+    <span class="tag" style="background:var(--pk);color:#fff">펌킨하우스 제작 핸드북</span>
+    <h2>내 고양이도 주인공으로 만들어 볼래요?</h2>
+    <p class="lead">쑤니 영상을 만든 공정 그대로 담았습니다. 사진 한 장으로 캐릭터를 고정하는 법부터 드리미나 컷별 프롬프트 원문까지.</p>
+    <p class="price" data-price></p>
+    <div class="row"><a class="btn" href="handbook.html">핸드북 자세히 보기</a></div>
+  </div>
+</div></section>
+
+<footer></footer>
+<script>
+{
+const eps=[
+  {k:'churu',t:'츄르 소리 편',d:'봉지 뜯는 소리 한 번에 거실 끝에서 순간이동'},
+  {k:'bed',t:'비싼 침대 편',d:'큰맘 먹고 산 새 침대보다 택배 상자'},
+  {k:'tail',t:'꼬리 복수 편',d:'꼬리 깔린 날 밤, 쑤니의 귀여운 복수'},
+  {k:'pill',t:'약 먹이기 편',d:'밥에도 물에도 안 넘어간 쑤니, 엄마의 마지막 작전은 츄르'}
+];
+document.getElementById('eplist').innerHTML=eps.map(e=>`<figure class="ep"><div class="v"><video src="vid/${e.k}.mp4" poster="img/${e.k}.jpg" muted loop playsinline autoplay preload="metadata" aria-label="${e.t} 미리보기"></video><img class="poster" src="img/${e.k}.jpg" alt=""></div><h3>${e.t}</h3><p>${e.d}</p></figure>`).join('');
+}
+</script>
+<script src="site.js"></script>
+</body>
+</html>
