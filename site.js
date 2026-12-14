@@ -1,7 +1,7 @@
 {
 /* ===== 사이트 설정: 여기만 고치면 전 페이지에 반영됩니다 ===== */
 const SITE={
-  insta:'sooni.pumpkinhouse',          // 인스타 계정 아이디(개설 후 확정)
+  insta:'ssuni_pumpkinhouse',         // 인스타 계정 아이디(12/14 확정)
   price:79000,                          // 핸드북 판매가(원). 판매 페이지 가격과 같게
   storeUrl:'',                          // 라피드 판매 페이지 주소. 비어 있으면 '오픈 준비 중'으로 표시
   storeName:'라피드'
