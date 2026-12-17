@@ -8,7 +8,10 @@
 <meta name="description" content="호박 집에 사는 진짜 고양이 쑤니의 하루를 대사 없는 3D 애니메이션으로 만듭니다.">
 <meta property="og:title" content="쑤니의 펌킨하우스">
 <meta property="og:description" content="진짜 고양이 쑤니의 하루를 3D 애니로">
-<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="ko" href="https://ssunicat.com/">
+<link rel="alternate" hreflang="en" href="https://ssunicat.com/en/">
+<link rel="stylesheet" href="style.css?v=20261216">
+<script>(function(){try{var l=localStorage.getItem('lang');if(l==='ko')return;var ls=navigator.languages||[navigator.language||''];if(l==='en'||!ls.some(function(x){return /^ko/i.test(x)})){var p=location.pathname.split('/').pop();location.replace('en/'+(p==='index.html'?'':p)+location.search+location.hash)}}catch(e){}})()</script>
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:clamp(24px,4vw,64px)}
 .hero .art{position:relative}
@@ -47,7 +50,7 @@
 <body>
 <header><div class="wrap">
   <a class="logo" href="index.html"><img src="img/face.webp" alt="">쑤니의 펌킨하우스</a>
-  <nav><a class="hide-s" href="#episodes">에피소드</a><a class="hide-s" href="#family">가족</a><a href="handbook.html">제작 핸드북</a></nav>
+  <nav><a class="hide-s" href="#episodes">에피소드</a><a class="hide-s" href="#family">가족</a><a href="handbook.html">제작 핸드북</a><a href="en/" data-lang="en" lang="en" aria-label="English">EN</a></nav>
 </div></header>
 
 <section class="band pk"><div class="wrap hero">
@@ -127,6 +130,6 @@ const eps=[
 document.getElementById('eplist').innerHTML=eps.map(e=>`<figure class="ep"><div class="v"><video src="vid/${e.k}.mp4" poster="img/${e.k}.jpg" muted loop playsinline autoplay preload="metadata" aria-label="${e.t} 미리보기"></video><img class="poster" src="img/${e.k}.jpg" alt=""></div><h3>${e.t}</h3><p>${e.d}</p></figure>`).join('');
 }
 </script>
-<script src="site.js?v=20261214b"></script>
+<script src="site.js?v=20261217"></script>
 </body>
 </html>

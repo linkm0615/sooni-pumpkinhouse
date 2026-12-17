@@ -6,7 +6,10 @@
 <title>펌킨하우스 제작 핸드북</title>
 <meta name="claude:search" content="고양이 사진 한 장으로 3D 애니메이션 릴스를 만드는 공정을 담은 디지털 핸드북의 판매 페이지. 호박색 화면에 가격, 문제와 해결, 9단계 목차, 구성품, 구매 안내, 자주 묻는 질문이 있다. 온라인 강의 상품 상세페이지, 전자책 판매 페이지.">
 <meta name="description" content="쑤니 영상을 만든 공정 그대로. 캐릭터 고정부터 드리미나 프롬프트 원문까지 담은 전자책과 작업 폴더.">
-<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="ko" href="https://ssunicat.com/handbook.html">
+<link rel="alternate" hreflang="en" href="https://ssunicat.com/en/handbook.html">
+<link rel="stylesheet" href="style.css?v=20261216">
+<script>(function(){try{var l=localStorage.getItem('lang');if(l==='ko')return;var ls=navigator.languages||[navigator.language||''];if(l==='en'||!ls.some(function(x){return /^ko/i.test(x)})){var p=location.pathname.split('/').pop();location.replace('en/'+(p==='index.html'?'':p)+location.search+location.hash)}}catch(e){}})()</script>
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
 .hero img{border-radius:28px;box-shadow:0 30px 60px -24px rgba(80,30,0,.5)}
@@ -64,7 +67,7 @@ details p{color:var(--soft);margin:0 0 16px}
 <body>
 <header><div class="wrap">
   <a class="logo" href="index.html"><img src="img/face.webp" alt="">쑤니의 펌킨하우스</a>
-  <nav><a class="hide-s" href="#toc">목차</a><a class="hide-s" href="#faq">자주 묻는 질문</a><a class="btn sm" data-buy href="#">구매하기</a></nav>
+  <nav><a class="hide-s" href="#toc">목차</a><a class="hide-s" href="#faq">자주 묻는 질문</a><a class="btn sm" data-buy="구매하기" href="#">구매하기</a><a href="en/handbook.html" data-lang="en" lang="en" aria-label="English">EN</a></nav>
 </div></header>
 
 <section class="band pk"><div class="wrap hero">
@@ -209,6 +212,6 @@ details p{color:var(--soft);margin:0 0 16px}
 </div></section>
 
 <footer></footer>
-<script src="site.js?v=20261214b"></script>
+<script src="site.js?v=20261217"></script>
 </body>
 </html>

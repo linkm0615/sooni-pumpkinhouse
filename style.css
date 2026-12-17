@@ -48,3 +48,8 @@ footer dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin
 footer dt{color:#a88a72}footer dd{margin:0}
 .blank{color:#ff9a4d}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}video{display:none}.poster{display:block!important}}
+nav a{white-space:nowrap}
+@media(max-width:480px){.logo{font-size:15px;gap:8px}.logo img{width:32px;height:32px}nav a{padding:10px 8px;font-size:14px}nav .btn.sm{padding:0 14px}header .wrap{gap:8px}}
+.logo img{flex:none}
+.logo{min-width:0}
+@media(max-width:480px){.logo{white-space:normal;line-height:1.15}}

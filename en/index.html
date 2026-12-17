@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sooni's Pumpkin House</title>
+<meta name="description" content="The everyday life of Sooni, a real orange cat who lives in a pumpkin house, told as dialogue-free 3D animation.">
+<meta property="og:title" content="Sooni's Pumpkin House">
+<meta property="og:description" content="A real cat's everyday life, as 3D animation">
+<link rel="alternate" hreflang="ko" href="https://ssunicat.com/">
+<link rel="alternate" hreflang="en" href="https://ssunicat.com/en/">
+<link rel="stylesheet" href="../style.css?v=20261216">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:clamp(24px,4vw,64px)}
+.hero .art{position:relative}
+.hero .art img{border-radius:40% 40% 32px 32px;aspect-ratio:1;object-fit:cover;box-shadow:0 30px 60px -20px rgba(80,30,0,.45)}
+.hero .bubble{position:absolute;left:-14px;bottom:28px;background:#fff;color:#38200f;border-radius:18px;padding:12px 16px;font-weight:700;font-size:15px;box-shadow:0 10px 30px -10px rgba(0,0,0,.35)}
+.hero .btn.ghost{color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.hero .btn.white{background:#fff;color:#b44f05}
+@media(max-width:780px){.hero{grid-template-columns:1fr}.hero .art{order:-1}.hero .art img{aspect-ratio:4/3;border-radius:32px}.hero .bubble{left:12px;bottom:12px}}
+.vs{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center}
+.vs figure{margin:0}
+.vs figure img{border-radius:24px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.vs figcaption{font-weight:750;margin-top:10px}
+.marks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.marks li{display:flex;gap:12px;align-items:flex-start}
+.marks i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--pk);color:#fff;font-style:normal;font-weight:800;display:grid;place-items:center;font-size:14px;margin-top:1px}
+@media(max-width:780px){.vs{grid-template-columns:1fr}.vs figure{max-width:360px}}
+.eps{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.eps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.eps>*{flex:0 0 min(62vw,260px);scroll-snap-align:start}}
+.ep{margin:0}
+.ep .v{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/16;background:#2a1c12}
+.ep video,.ep .poster{width:100%;height:100%!important;object-fit:cover}
+.ep .poster{display:none}
+.ep h3{margin:14px 0 4px}
+.ep p{color:#fff2e4;font-size:15px;margin:0}
+.fam{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:780px){.fam{grid-template-columns:1fr}}
+.fam .card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center}
+.fam img{width:96px;height:120px;object-fit:cover;object-position:top;border-radius:16px;background:var(--pk2)}
+.fam b{font-size:18px}
+.cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.cta img{border-radius:24px}
+.cta .price{font-size:clamp(28px,3.4vw,38px);font-weight:850;color:#fff}
+@media(max-width:780px){.cta{grid-template-columns:1fr}}
+</style>
+<style>body{word-break:normal}</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="./"><img src="../img/face.webp" alt="">Sooni's Pumpkin House</a>
+  <nav><a class="hide-s" href="#episodes">Episodes</a><a class="hide-s" href="#family">Family</a><a href="handbook.html">Handbook</a><a href="../index.html" data-lang="ko" lang="ko" aria-label="한국어">한국어</a></nav>
+</div></header>
+
+<section class="band pk"><div class="wrap hero">
+  <div>
+    <span class="tag">A real cat · AI 3D animation</span>
+    <h1>A real cat in a pumpkin house, and her everyday life</h1>
+    <p class="lead" style="color:inherit;font-weight:700;margin-bottom:6px">We make these to keep our cat, and our family's story, for a lifetime.</p>
+    <p class="lead">An orange tabby with four white socks. Every episode is something the real Sooni actually does, turned into a 15–35 second animation with no dialogue.</p>
+    <div class="row">
+      <a class="btn white" data-insta href="#">Watch on Instagram</a>
+      <a class="btn ghost" href="handbook.html">How we make Sooni</a>
+    </div>
+  </div>
+  <div class="art"><img src="../img/hero.webp" alt="Animated Sooni peeking over the sofa at a treat" width="900" height="900"><div class="bubble">Did someone just open a treat?</div></div>
+</div></section>
+
+<section class="band"><div class="wrap grid vs">
+  <figure><img src="../img/anim.webp" alt="Sooni as a 3D animated character" loading="lazy"></figure>
+  <div class="txt">
+    <span class="tag">A character that started from one photo</span>
+    <h2>The same Sooni in every single cut</h2>
+    <p class="soft">In AI video, a cat's looks tend to change from shot to shot. At Pumpkin House we lock three features of the real Sooni first, then make every scene around them.</p>
+    <ul class="marks">
+      <li><i>1</i><span>A white bib on her chest and a white stripe down her nose</span></li>
+      <li><i>2</i><span>White socks on all four paws</span></li>
+      <li><i>3</i><span>Mackerel stripes on her back and sides, and a chubby build</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band pk" id="episodes"><div class="wrap">
+  <span class="tag">Episodes</span>
+  <h2>30 seconds that are funny even on mute</h2>
+  <p class="lead">No captions, no dialogue. The story comes across through faces and actions alone, so it works in any language.</p>
+  <div class="grid eps" id="eplist"></div>
+</div></section>
+
+<section class="band" id="why" style="padding-bottom:0"><div class="wrap grid vs">
+  <figure><img src="../img/window.webp" alt="Sooni's animated window corner with the pumpkin house" loading="lazy"></figure>
+  <div class="txt">
+    <span class="tag">Why we make Sooni</span>
+    <h2>So we can look back on Sooni's story, forever</h2>
+    <p class="soft">Days with a cat go by fast. The face that came running at the sound of a treat pouch, the hurt look the day her tail got sat on, the day she chose the shipping box over a brand-new bed. A photo can't hold those moments, so we turn them into animation and keep them for life.</p>
+  </div>
+</div></section>
+
+<section class="band" id="family"><div class="wrap">
+  <span class="tag">The Pumpkin House family</span>
+  <h2>A sly cat and her two humans</h2>
+  <div class="grid fam" style="margin-top:24px">
+    <div class="card"><img src="../img/anim.webp" alt="Sooni" loading="lazy"><div><b>Sooni</b><p class="soft" style="margin:4px 0 0">A sly little troublemaker. She hears a treat pouch three rooms away, and she always gets even.</p></div></div>
+    <div class="card"><img src="../img/mom.webp" alt="Mom" loading="lazy"><div><b>Mom</b><p class="soft" style="margin:4px 0 0">The strategist. When Sooni sees through a plan, she changes tactics and tries again until it works.</p></div></div>
+    <div class="card"><img src="../img/dad.webp" alt="Dad" loading="lazy"><div><b>Dad</b><p class="soft" style="margin:4px 0 0">The pushover. One treat pouch and he's defenseless. Sooni's personal snack supplier.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band dark"><div class="wrap cta">
+  <img src="../img/turn.webp" alt="Sooni character turnaround: front, side and back" loading="lazy">
+  <div>
+    <span class="tag" style="background:var(--pk);color:#fff">Pumpkin House Production Handbook</span>
+    <h2>Want to make your own cat the star?</h2>
+    <p class="lead">Everything we use to make Sooni's videos, step by step. From locking your cat's character with one photo to the exact Dreamina prompts for every clip.</p>
+    <p class="price" data-price></p>
+    <div class="row"><a class="btn" href="handbook.html">See the handbook</a></div>
+  </div>
+</div></section>
+
+<footer></footer>
+<script>
+{
+const eps=[
+  {k:'churu',t:'The Treat Pouch',d:'One rustle of a treat pouch and she teleports across the living room'},
+  {k:'bed',t:'The Expensive Bed',d:'A pricey new bed, or the box it came in?'},
+  {k:'tail',t:'Tail Revenge',d:'The night after her tail got sat on: sweet, sweet revenge'},
+  {k:'pill',t:'Pill Time',d:'Not in her food, not in her water. Mom\'s last plan: a treat'}
+];
+document.getElementById('eplist').innerHTML=eps.map(e=>`<figure class="ep"><div class="v"><video src="../vid/${e.k}.mp4" poster="../img/${e.k}.jpg" muted loop playsinline autoplay preload="metadata" aria-label="${e.t} preview"></video><img class="poster" src="../img/${e.k}.jpg" alt=""></div><h3>${e.t}</h3><p>${e.d}</p></figure>`).join('');
+}
+</script>
+<script src="../site.js?v=20261217"></script>
+</body>
+</html>
