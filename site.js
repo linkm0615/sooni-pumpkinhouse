@@ -9,7 +9,7 @@ const SITE={
   },
   en:{                                  // 영어 페이지(/en/, 해외 결제)
     price:55,                           // 핸드북 판매가(달러). 검로드 상품 가격과 같게
-    storeUrl:'',                        // 검로드 상품 주소(예: https://아이디.gumroad.com/l/sooni). 비면 'Opening soon'
+    storeUrl:'https://ssunipumpkinhouse.gumroad.com/l/handbook',   // 검로드 상품 주소. 비면 'Opening soon'
     storeName:'Gumroad'
   }
 };
